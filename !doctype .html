@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+      <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0"> 
+           <h1><marquee bgcolor="blue"> Welcome To TechNova!!!</marquee></h1>
+<img src="ken_logos.png" alt=" pictures" length="50" width="500">
+<title>TechNova solutions</title>
+</head>
+<body> 
+<header>
+ <nav>
+     <ul>
+      <li><a href="technovasolutions.io">
+          <li><a href="#service">Service</a></li>
+         </ul>
+        </nav>
+          </header>
+            <section id="home">
+  <p>Innovating the future,today</p>
+<a href="https://technova-sol.com">
+ <button>Learn more</button>
+</a>
+</section>
+  <section id="service">
+<h2><u>Our Services.</u></h2>
+<h2>Web development</h2>
+<p>Building responsive and scalable web applications.</p>
+</div>
+<div class="service-card">
+<h3>Artificial Intelligence</h3>
+<p>Developing intelligent systems that learn and adapt.</p>
+</div>
+<div class="service-card">
+  <h3>Cybersecurity</h3>
+  <p> Protecting your data and systems from cyber threats.</p>
+   </div>
+</section>
+<section id="about">
+<h2>About Us</h2>
+<p>TechNova is a technology company dedicated to innovation and excellence.</p>
+  </section>
+<section id="about">
+<h2>Get In Touch</h2>
+<form>
+<label for="Full Name"><b>Full Name:</b></label>
+<input type="text" id="Full Name"><br>
+<label for="Email Address"><b>Email Address:</b></label>
+<input type="text" id="Email Address"><br>
+<label for="Subject"><b>Subject:</b></label>
+<input type="text" id="Subject"><br>
+<button>Send</button>
+<textarea placeholder="Messsage"></textarea>
+<h1><marquee bgcolor="cyan">contact us on 0245009379/0500678431. thank you for your service. KENN-PONG.GH1</marquee></h1>
+</form>
+</section>
+</body>
+</html>
+
+<style>
+body{
+     background-color:white;
+    font-family:Arial, sans-serif;
+  margin:0;
+    padding:2;
+ body{
+ margin:0;
+ padding:0;
+ background-image:
+url("Sunday copy.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+font-family: Arial, sans-serif;
+color:white:
+min-height:100vh;
+}
+header{
+background-color:grey;
+color:yellow;
+padding:1em;
+text-align:;
+}
+header nav ul {
+list-styles:none;
+margin:0;
+padding:;
+}
+header nav ul li{
+display:inline-block;
+margin-right:20px;
+}
+header nav a {
+color:blue;
+text-decoration:underline:
+}
+#home{
+background-image:
+linear-gradient(to bottom,black, blue,black);
+color:#fff000;
+padding:4em;
+text-align:center;
+}
+#service {
+padding:2em;
+}
+.service-card {
+backgroud-color:blue;
+paddind:5em;
+margin:1em;
+border:1px solid #ddd;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+#about{
+padding:2em;
+background-color:grey;
+}
+#contact{
+padding:2em;
+}
+form {
+max-width: 500px;
+margin: 0 auto;
+}
+input, textarea {
+width:70%;
+padding:0.5em;
+border;1px solid #ccc;
+}
+button{
+background-color:#333;
+color:#fff;
+padding:1em 2em;
+border:none;
+cursor: pointer;
+}
+button:hover {
+background-color:#333;
+}
+
+<script>
+document.querySelectorAll("nav ul li a").forEach(link=> {
+link. addEventListener("click",
+  function (e) { 
+    if
+(this.getAttribute("href").startWith("#")) {
+                e.preventDefault();
+                conts target=
+document.querySelector(this.getAttribute("href"));
+target.scrollIntoView({ behavior:
+    "smooth"});
+                                      }
+        });
+      });
+conts learnMoreBtn =
+document.querySelector("button");
+learnMoreBtn.addEventListner("click",()=> {
+document.querySelector("#about").scrollIntoView({behavior:"smooth"});
+});
+conts form =
+document.query.Selector("form");
+form.addEventListner("send", (e) => {
+e.preventDefault();
+conts name=
+form.querySelector("input{type='text'}")
+.value.trim();
+conts message=
+form.querySelector("textarea").value.trim();
+     if (name=== "" || email === "" || message === "") {
+   alert("Please fill in all fields before sending.");
+} else{
+alert("Message sent successfully!.");
+    form.reset();
+}
+});
+document.addEventListner("mousemove",(e) => {
+  document.body.style.backgroundColor= 'rgba(${e.ClientX % 225}, ${e.clientY%
+% 255}, 150, o.1)' ;
+});
+</script>
+
+
+
+
+
+
+
+
